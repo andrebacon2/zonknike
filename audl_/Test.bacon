@@ -1,0 +1,60 @@
+data:
+	version:
+		2.0
+	end-version
+	title:
+		TestBacon
+	end-title
+	names:
+		Daniel=MC
+		Arlo=AR
+		NARRATOR=XX
+	end-names
+end-data
+
+%_start
+
+	=MC
+	wow!\n
+	i can't believe we're finally speaking again!
+
+	=AR
+	I Know! It's
+	\wacky{Amazing!}
+
+	=AR
+	Wanna see more?
+	#explicit
+
+		1: Sure!
+			cond:
+				settings.moonwalkingMode == 1
+			end-cond
+
+		2: No...
+
+
+%No...
+
+	=MC
+	uh... no thanks.
+
+	=AR
+	Oh. OK.
+	#end
+
+%Sure!
+
+	=MC
+	uh... sure, i guess.
+
+	=AR
+	Well Too Bad! I'm Out Of Words Now.
+	#implicit
+
+		1: _shutUp
+
+%_shutUp
+
+	=MC
+	oh. sorry, then.
